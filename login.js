@@ -145,6 +145,7 @@ loginForm?.addEventListener("submit", async event => {
     setMessage("Signed in successfully.");
     authDropdown.hidden = true;
     loginToggle.setAttribute("aria-expanded", "false");
+    window.location.assign("loggedin.html");
 });
 
 signupForm?.addEventListener("submit", async event => {

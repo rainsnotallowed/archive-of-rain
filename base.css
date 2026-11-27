@@ -127,6 +127,7 @@
     display: flex;
     flex-direction: row;
     justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
 }
 .item-button{
     background-color: rgb(44, 100, 153);
@@ -186,4 +187,44 @@
 hr{
     color: #1e1e1e;
     border: #000000 solid 2px;
+}
+
+.base-layout{
+    display: flex;
+    flex-direction: row;
+
+}
+.information-layout{
+    display: flex;
+    flex-direction: column;
+    margin-right: 50px;
+    padding: 20px;
+}
+.dnd-img{
+    border: #000000 solid;
+    border-radius: 3px;
+    margin-bottom: 20px;
+    height: 500px;
+    width: auto;
+    margin-right: 10px;
+}
+.headings{ 
+    text-decoration: underline;
+    
+}
+.dnd-drawimg-alania{
+    height: 700px;
+    width: 300px;
+    border: #000000 solid;
+    border-radius: 3px;
+    margin-bottom: 20px;
+    margin-right: 10px;
+}
+.dnd-drawimg-petra{
+    height: 600px;
+    width: 300px;
+    border: #000000 solid;
+    border-radius: 3px;
+    margin-bottom: 20px;
+    margin-right: 10px;
 }
