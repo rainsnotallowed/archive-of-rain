@@ -15,12 +15,40 @@
                 profile
             </button>
             <section class="auth-dropdown" id="auth-dropdown" aria-label="Account access" hidden>
-                <div class="profile-base">
+                <div class="auth-tabs" role="tablist" aria-label="Choose an account action">
+                    <button class="auth-tab" id="login-tab" type="button" role="tab" aria-selected="true" aria-controls="login-form">Log in</button>
+                    <button class="auth-tab" id="signup-tab" type="button" role="tab" aria-selected="false" aria-controls="signup-form">Create account</button>
+                </div>
+                <form id="login-form" class="auth-form" role="tabpanel" aria-labelledby="login-tab">
+                    <h2>Log in</h2>
+                    <label for="login-email">Email</label>
+                    <input id="login-email" name="email" type="email" autocomplete="email" required>
+                    <label for="login-password">Password</label>
+                    <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+                    <button class="auth-submit" type="submit">Log in</button>
+                    <button class="auth-tab" id="forgotPassword" type="button">Forgot password?</button>
+                </form>
+                <form id="signup-form" class="auth-form" role="tabpanel" aria-labelledby="signup-tab" hidden>
+                    <h2>Create account</h2>
+                    <label for="signUpFirstName">First name</label>
+                    <input id="signUpFirstName" name="firstName" type="text" autocomplete="given-name" required>
+                    <label for="signUpLastName">Last name</label>
+                    <input id="signUpLastName" name="lastName" type="text" autocomplete="family-name" required>
+                    <label for="signUpEmail">Email</label>
+                    <input id="signUpEmail" name="email" type="email" autocomplete="email" required>
+                    <label for="signUpPassword">Password (at least 6 characters)</label>
+                    <input id="signUpPassword" name="password" type="password" autocomplete="new-password" minlength="6" required>
+                    <button class="auth-submit" type="submit">Create account</button>
+                </form>
+                <p class="auth-message" id="auth-message" role="status" aria-live="polite"></p>
+            </section>
+            <section class="auth-dropdown" id="profile-dropdown" aria-label="Your profile" hidden>
+                <div class="profile-base" id="profile-base" hidden>
                     <img src="default-pfp.jpg" alt="" class="profile-pic">
-                    <h1 id="profile-username">Your profile</h1>
-                    <h2 class="profile-email" id="profile-email"></h2>
+                    <h2 id="profile-username">Your profile</h2>
+                    <p class="profile-email" id="profile-email"></p>
                     <button class="auth-submit" id="sign-out" type="button">Log out</button>
-                    <p class="auth-message" id="auth-message" role="status" aria-live="polite"></p>
+                    <p class="auth-message" id="profile-message" role="status" aria-live="polite"></p>
                 </div>
             </section>
         </div>
@@ -30,11 +58,10 @@
         <div class="info-base">
             <div class="spacing">
                 
-                <a href="test.html">
+                <a href="DM-JOSH.html">
                     <button class="item-button">
                         <div class="fic-info">
-                            <h2>(name)</h2>
-                            <h4>(information)</h4>
+                            <h2>The Adventures Of The Starcrossed Guild </h2>
                         </div>
                     </button> 
                 </a>      
@@ -42,8 +69,7 @@
                 <a href="test.html">
                     <button class="item-button">
                         <div class="fic-info">
-                            <h2>(name)</h2>
-                            <h4>(information)</h4>
+                            <h2>Kay Campaign</h2>
                         </div>
                     </button> 
                 </a>
@@ -51,29 +77,11 @@
                 <a href="test.html">
                     <button class="item-button">
                         <div class="fic-info">
-                            <h2>(name)</h2>
-                            <h4>(information)</h4>
+                            <h2>Elyssa Campaign</h2>
                         </div>
                     </button> 
                 </a>      
-
-                <a href="test.html">
-                    <button class="item-button">
-                        <div class="fic-info">
-                            <h2>(name)</h2>
-                            <h4>(information)</h4>
-                        </div>
-                    </button> 
-                </a>  
-
-                <a href="test.html">
-                    <button class="item-button">
-                        <div class="fic-info">
-                            <h2>(name)</h2>
-                            <h4>(information)</h4>
-                        </div>
-                    </button> 
-                </a>  
+ 
             </div>
         </div>
         <hr>
@@ -85,7 +93,6 @@
                     <button class="item-button">
                         <div class="fic-info">
                             <h2>(name)</h2>
-                            <h4>(information)</h4>
                         </div>
                     </button> 
                 </a>      
@@ -94,7 +101,6 @@
                     <button class="item-button">
                         <div class="fic-info">
                             <h2>(name)</h2>
-                            <h4>(information)</h4>
                         </div>
                     </button> 
                 </a>
@@ -103,28 +109,13 @@
                     <button class="item-button">
                         <div class="fic-info">
                             <h2>(name)</h2>
-                            <h4>(information)</h4>
                         </div>
                     </button> 
                 </a>      
 
-                <a href="test.html">
-                    <button class="item-button">
-                        <div class="fic-info">
-                            <h2>(name)</h2>
-                            <h4>(information)</h4>
-                        </div>
-                    </button> 
-                </a>  
+ 
                 
-                <a href="test.html">
-                    <button class="item-button">
-                        <div class="fic-info">
-                            <h2>(name)</h2>
-                            <h4>(information)</h4>
-                        </div>
-                    </button> 
-                </a>  
+
             </div>
         </div>
 
@@ -133,6 +124,6 @@
     
 
 <script src="dropdown.js"></script>
-<script type="module" src="firebase.js"></script>
+<script type="module" src="nav.js"></script>
 </body>
 </html>

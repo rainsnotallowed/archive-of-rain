@@ -26,26 +26,37 @@
                     <label for="login-password">Password</label>
                     <input id="login-password" name="password" type="password" autocomplete="current-password" required>
                     <button class="auth-submit" type="submit">Log in</button>
+                    <button class="auth-tab" id="forgotPassword" type="button">Forgot password?</button>
                 </form>
                 <form id="signup-form" class="auth-form" role="tabpanel" aria-labelledby="signup-tab" hidden>
                     <h2>Create account</h2>
-                    <label for="signup-username">Username</label>
-                    <input id="signup-username" name="username" type="text" autocomplete="username" required>
+                    <label for="signUpFirstName">First name</label>
+                    <input id="signUpFirstName" name="firstName" type="text" autocomplete="given-name" required>
+                    <label for="signUpLastName">Last name</label>
+                    <input id="signUpLastName" name="lastName" type="text" autocomplete="family-name" required>
                     <label for="signup-email">Email</label>
-                    <input id="signup-email" name="email" type="email" autocomplete="email" required>
+                    <input id="signUpEmail" name="email" type="email" autocomplete="email" required>
                     <label for="signup-password">Password (at least 6 characters)</label>
-                    <input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="6" required>
+                    <input id="signUpPassword" name="password" type="password" autocomplete="new-password" minlength="6" required>
                     <button class="auth-submit" type="submit">Create account</button>
                 </form>
                 <p class="auth-message" id="auth-message" role="status" aria-live="polite"></p>
             </section>
+            <section class="auth-dropdown" id="profile-dropdown" aria-label="Your profile" hidden>
+                <div class="profile-base" id="profile-base" hidden>
+                    <h2 id="profile-username">Your profile</h2>
+                    <p class="profile-email" id="profile-email"></p>
+                    <button class="auth-submit" id="sign-out" type="button">Log out</button>
+                    <p class="auth-message" id="profile-message" role="status" aria-live="polite"></p>
+                </div>
+            </section>
         </div>
     </div>
     <div class="info-base">
-        <h1>kay was here</h1>
+        <h1>hi gang</h1>
 
     </div>
 <script src="dropdown.js"></script>
-<script type="module" src="firebase.js"></script>
+<script type="module" src="nav.js"></script>
 </body>
 </html>
