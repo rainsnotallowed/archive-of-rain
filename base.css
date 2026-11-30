@@ -252,9 +252,17 @@ hr{
 }
 .seraph-drawing{    
     height: 300px;
-    width: 300px;
+    width: 200px;
     border: #000000 solid;
     border-radius: 3px;
     margin-bottom: 20px;
     margin-right: 10px;
+}
+.dnd-character-drawing{
+       height: 300px;
+    width: 200px;
+    border: #000000 solid;
+    border-radius: 3px;
+    margin-bottom: 20px;
+    margin-right: 10px; 
 }
