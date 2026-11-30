@@ -214,7 +214,15 @@ hr{
 }
 .dnd-drawimg-alania{
     height: 700px;
-    width: 300px;
+    width: auto;
+    border: #000000 solid;
+    border-radius: 3px;
+    margin-bottom: 20px;
+    margin-right: 10px;
+}
+.dnd-drawimg-alania1{
+    height: 700px;
+    width: auto;
     border: #000000 solid;
     border-radius: 3px;
     margin-bottom: 20px;
@@ -222,6 +230,28 @@ hr{
 }
 .dnd-drawimg-petra{
     height: 600px;
+    width: 300px;
+    border: #000000 solid;
+    border-radius: 3px;
+    margin-bottom: 20px;
+    margin-right: 10px;
+}
+.lore-layout{
+    display:flex;
+    flex-direction: column;
+
+}
+.guild-map-img{
+    height: 300px;
+    width: 300px;
+    border: #000000 1px solid;
+    border-radius: 3px;
+    margin-right: -4px;
+    margin-bottom: -3px;
+
+}
+.seraph-drawing{    
+    height: 300px;
     width: 300px;
     border: #000000 solid;
     border-radius: 3px;

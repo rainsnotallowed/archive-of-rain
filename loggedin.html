@@ -44,9 +44,20 @@
             </section>
             <section class="auth-dropdown" id="profile-dropdown" aria-label="Your profile" hidden>
                 <div class="profile-base" id="profile-base" hidden>
-                    <img src="default-pfp.jpg" alt="" class="profile-pic">
+                    <img id="users-profile-picture" class="profile-pic" src="default-pfp.jpg" alt="Profile picture">
                     <h2 id="profile-username">Your profile</h2>
                     <p class="profile-email" id="profile-email"></p>
+                    <button class="auth-submit" id="edit-profile-toggle" type="button">Edit profile</button>
+                    <form id="edit-profile-form" class="auth-form" hidden>
+                        <h3>Edit profile</h3>
+                        <label for="edit-profile-display-name">Display name</label>
+                        <input id="edit-profile-display-name" name="displayName" type="text" maxlength="60" required>
+                        <label for="edit-profile-picture">Profile picture (PNG, JPEG, or WebP; up to 5 MB)</label>
+                        <input id="edit-profile-picture" name="picture" type="file" accept="image/png,image/jpeg,image/webp">
+                        <button class="auth-submit" type="submit">Save profile</button>
+                        <button class="auth-tab" id="edit-profile-cancel" type="button">Cancel</button>
+                        <p id="edit-profile-message" class="auth-message" role="status" aria-live="polite"></p>
+                    </form>
                     <button class="auth-submit" id="sign-out" type="button">Log out</button>
                     <p class="auth-message" id="profile-message" role="status" aria-live="polite"></p>
                 </div>

@@ -54,7 +54,7 @@ async function loadUser(user) {
 
         const firstName = userData.firstName || "";
         const lastName = userData.lastName || "";
-        const displayName = `${firstName} ${lastName}`.trim() || user.displayName || "Your profile";
+        const displayName = userData.displayName || `${firstName} ${lastName}`.trim() || user.displayName || "Your profile";
 
         loginToggle.textContent = "Profile";
         loginToggle.setAttribute("aria-controls", "profile-dropdown");
@@ -67,8 +67,10 @@ async function loadUser(user) {
             profileBase.hidden = false;
             const nameEl = document.querySelector("#profile-username");
             const emailEl = document.querySelector("#profile-email");
+            const pictureEl = document.querySelector("#users-profile-picture");
             if (nameEl) nameEl.textContent = displayName;
             if (emailEl) emailEl.textContent = user.email || "";
+            if (pictureEl) pictureEl.src = userData.profilePictureUrl || "default-pfp.jpg";
         }
 
         localStorage.setItem("firstName", firstName);
